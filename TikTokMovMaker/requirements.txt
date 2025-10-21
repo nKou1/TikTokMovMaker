@@ -1,0 +1,9 @@
+openai>=1.12.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+aiohttp>=3.9.0
+
+# 動画結合にはffmpegが必要です
+# Mac: brew install ffmpeg
+# Linux: sudo apt install ffmpeg
+# Windows: https://ffmpeg.org/download.html
