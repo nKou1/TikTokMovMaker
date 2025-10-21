@@ -1,8 +1,0 @@
-.env
-.venv/
-__pycache__/
-*.pyc
-outputs/scenes/*.mp4
-outputs/final/*.mp4
-*.mp4
-.DS_Store
